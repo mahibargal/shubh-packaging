@@ -107,8 +107,8 @@ Render gives a free URL like: `https://shubh-packaging.onrender.com`
 | **Region** | Singapore (closest to India) |
 | **Branch** | `main` |
 | **Runtime** | `Node` |
-| **Build Command** | *(leave empty)* |
-| **Start Command** | `node server.js` |
+| **Build Command** | `npm install` |
+| **Start Command** | `npm start` |
 | **Plan** | **Free** |
 
 4. Click **Advanced** → turn **OFF** **Auto-Deploy**
