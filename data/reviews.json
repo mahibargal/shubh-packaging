@@ -1,0 +1,40 @@
+{
+  "reviews": [
+    {
+      "id": "rmsbzpggehf",
+      "name": "Shubham",
+      "role": "Restaurant Owner",
+      "rating": 5,
+      "text": "Shubh Enterprises supplies all our delivery packaging. Great quality containers at unbeatable wholesale prices and always on time!",
+      "date": "2026-08-02T16:03:37.742Z",
+      "approved": true
+    },
+    {
+      "id": "rmsbzoo7nfn",
+      "name": "Shubhangi Gayke",
+      "role": "Reastaurant",
+      "rating": 5,
+      "text": "Shubh Enterprises supplies all our delivery packaging. Great quality containers at unbeatable wholesale prices and always on time!",
+      "date": "2026-08-02T16:03:01.139Z",
+      "approved": true
+    },
+    {
+      "id": "rmsby9r7e67",
+      "name": "Chetan Bargal",
+      "role": "Restaurant Staff",
+      "rating": 4,
+      "text": "Good to buy every packaging material, good enterprises",
+      "date": "2026-08-02T15:23:25.562Z",
+      "approved": true
+    },
+    {
+      "id": "rmsby7i6r7c",
+      "name": "Mahesh Bargall",
+      "role": "Restaurant Staff",
+      "rating": 5,
+      "text": "Nice place to buy.",
+      "date": "2026-08-02T15:21:40.564Z",
+      "approved": true
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+# CI runs on every push/PR.
+# Deploy to live site runs ONLY after you manually approve in GitHub Actions.
+#
+# Required GitHub secret:
+#   RENDER_DEPLOY_HOOK_URL  → from Render dashboard → your service → Deploy Hook
+
+name: CI / CD
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+  workflow_dispatch:  # lets you run deploy manually from GitHub UI
+
+jobs:
+  ci:
+    name: Check code
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "18"
+
+      - name: Validate server.js syntax
+        run: node --check server.js
+
+      - name: Validate frontend JavaScript
+        run: |
+          node --check public/js/main.js
+          node --check public/js/admin.js
+          node --check public/js/product.js
+
+      - name: Check required files exist
+        run: |
+          test -f data/products.json
+          test -f data/settings.json
+          test -f public/index.html
+          test -f public/images/logo.png
+
+  deploy:
+    name: Deploy to live (manual approval)
+    needs: ci
+    runs-on: ubuntu-latest
+    # Only deploy from main/master branch, not from pull requests
+    if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/master')
+    environment: production
+    steps:
+      - name: Trigger Render deploy
+        run: |
+          if [ -z "${{ secrets.RENDER_DEPLOY_HOOK_URL }}" ]; then
+            echo "ERROR: Add RENDER_DEPLOY_HOOK_URL secret in GitHub repo settings."
+            exit 1
+          fi
+          curl -fsS -X POST "${{ secrets.RENDER_DEPLOY_HOOK_URL }}"
+          echo ""
+          echo "Deploy triggered successfully. Check Render dashboard for status."

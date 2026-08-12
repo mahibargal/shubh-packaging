@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shubh Enterprises | Wholesale Food Packaging Supplier</title>
+  <meta name="description" content="Wholesale supplier of food packaging material for Zomato, Swiggy & restaurants. Containers, meal boxes, carry bags, cutlery, foil and more at best bulk prices." />
+  <link rel="icon" type="image/png" href="/images/logo.png" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="/">
+        <div class="brand-logo" id="brandLogo"><img src="/images/logo.png" alt="Shubh Enterprises logo" /></div>
+        <div class="brand-text">
+          <div class="brand-name" id="brandName">Shubh Enterprises</div>
+          <div class="brand-tag" id="brandTag">Wholesale Food Packaging</div>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#why">Why Us</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-primary" id="navCall" href="#contact">Get a Quote</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#why">Why Us</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge">&#127793; 100% Food-Grade &amp; Eco-Friendly Options</div>
+        <h1 id="heroTitle">Complete Packaging Material for <span>Online Food Delivery</span></h1>
+        <p class="lead" id="heroSubtitle">Your one-stop wholesale supplier for Zomato, Swiggy &amp; restaurant packaging.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">Browse Products</a>
+          <a class="btn btn-outline" id="heroWhatsapp" href="#" target="_blank" rel="noopener">Enquire on WhatsApp</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><div class="num" id="statYears">10+</div><div class="label">Years Experience</div></div>
+          <div class="stat"><div class="num" id="statProducts">150+</div><div class="label">Products</div></div>
+          <div class="stat"><div class="num" id="statClients">500+</div><div class="label">Happy Clients</div></div>
+          <div class="stat"><div class="num">24/7</div><div class="label">Bulk Supply</div></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="float-card fc1">&#128230; Bulk Orders</div>
+        <div class="float-card fc2">&#9889; Fast Delivery</div>
+        <div class="float-card fc3">&#8377; Best Prices</div>
+        <img class="hero-img" src="/images/hero.png" alt="Food packaging materials" />
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Our Products</div>
+        <h2>Everything You Need to Pack &amp; Deliver</h2>
+        <p>From leak-proof containers to eco-friendly boxes and cutlery &mdash; all at wholesale prices.</p>
+      </div>
+      <div class="products-toolbar">
+        <div class="search-box">
+          <input type="text" id="searchInput" placeholder="Search products..." />
+        </div>
+        <div class="filters" id="filters"></div>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <div class="container about-grid">
+      <div class="about-visual">&#128666;</div>
+      <div class="about-text">
+        <div class="eyebrow">About Us</div>
+        <h2 id="aboutHeading">Trusted Wholesale Packaging Partner</h2>
+        <p id="aboutText">Loading...</p>
+        <ul class="about-points">
+          <li>Food-grade &amp; hygienic materials</li>
+          <li>Best wholesale &amp; bulk pricing</li>
+          <li>On-time delivery, every time</li>
+          <li>Custom branding available</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section id="why">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Why Choose Us</div>
+        <h2>Why Businesses Trust Shubh Enterprises</h2>
+        <p>Quality, reliability and the best prices for your food delivery business.</p>
+      </div>
+      <div class="why-grid" id="whyGrid"></div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="testimonials">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Testimonials</div>
+        <h2>What Our Customers Say</h2>
+        <p>Real feedback from restaurants, cloud kitchens and delivery businesses we serve.</p>
+        <button class="btn btn-primary" id="writeReviewBtn" style="margin-top:16px;">&#9733; Write a Review</button>
+      </div>
+      <div class="testi-carousel">
+        <button class="carousel-btn prev" id="testiPrev" aria-label="Previous reviews">&#8249;</button>
+        <div class="carousel-viewport">
+          <div class="testi-track" id="testiTrack"></div>
+        </div>
+        <button class="carousel-btn next" id="testiNext" aria-label="Next reviews">&#8250;</button>
+      </div>
+      <div class="carousel-dots" id="testiDots"></div>
+    </div>
+  </section>
+
+  <!-- REVIEW MODAL -->
+  <div class="review-overlay" id="reviewModal">
+    <div class="review-card">
+      <button class="review-close" id="reviewClose" aria-label="Close">&times;</button>
+      <h2>Share Your Experience</h2>
+      <p class="review-sub">We'd love to hear about your experience with us. Your review will appear on our website.</p>
+      <form id="reviewForm">
+        <div class="field">
+          <label>Your Rating</label>
+          <div class="star-input" id="starInput">
+            <span data-star="1">&#9733;</span><span data-star="2">&#9733;</span><span data-star="3">&#9733;</span><span data-star="4">&#9733;</span><span data-star="5">&#9733;</span>
+          </div>
+        </div>
+        <div class="field">
+          <label>Your Name *</label>
+          <input type="text" id="rName" required placeholder="e.g. Ramesh Patel" />
+        </div>
+        <div class="field">
+          <label>Business / Role (optional)</label>
+          <input type="text" id="rRole" placeholder="e.g. Restaurant Owner" />
+        </div>
+        <div class="field">
+          <label>Your Review *</label>
+          <textarea id="rText" required placeholder="Tell us about the quality, service, pricing..."></textarea>
+        </div>
+        <div class="review-msg" id="reviewMsg"></div>
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Submit Review</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="cta">
+        <h2>Need a Bulk Quote?</h2>
+        <p>Tell us what you need &mdash; we'll get back with the best wholesale rates.</p>
+        <div class="cta-actions">
+          <a class="btn btn-white" id="ctaWhatsapp" href="#" target="_blank" rel="noopener">&#128241; WhatsApp Us</a>
+          <a class="btn btn-accent" id="ctaCall" href="#">&#128222; Call Now</a>
+        </div>
+      </div>
+
+      <div class="contact-grid" style="margin-top:50px;">
+        <div>
+          <div class="eyebrow">Get in Touch</div>
+          <h2 style="font-size:32px;margin:8px 0 24px;">Contact Information</h2>
+          <div class="contact-info">
+            <div class="contact-item">
+              <div class="ico">&#128222;</div>
+              <div><div class="label">Phone</div><div class="value" id="cPhone">-</div></div>
+            </div>
+            <div class="contact-item">
+              <div class="ico">&#9993;</div>
+              <div><div class="label">Email</div><div class="value" id="cEmail">-</div></div>
+            </div>
+            <div class="contact-item">
+              <div class="ico">&#128205;</div>
+              <div><div class="label">Address</div><div class="value" id="cAddress">-</div></div>
+            </div>
+            <div class="contact-item" id="cGstWrap" style="display:none;">
+              <div class="ico">&#129534;</div>
+              <div><div class="label">GST Number</div><div class="value" id="cGst">-</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form">
+          <h3>Send an Enquiry</h3>
+          <p class="hint">Fill this and we'll open WhatsApp with your message ready to send.</p>
+          <form id="enquiryForm">
+            <div class="field">
+              <label>Your Name</label>
+              <input type="text" id="fName" required placeholder="e.g. Ramesh" />
+            </div>
+            <div class="field">
+              <label>Business / Restaurant Name</label>
+              <input type="text" id="fBusiness" placeholder="e.g. Tasty Kitchen" />
+            </div>
+            <div class="field">
+              <label>What do you need?</label>
+              <textarea id="fMessage" required placeholder="e.g. 5000 x 750ml containers, 2000 paper bags..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Send Enquiry on WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <div class="brand-logo brand-logo--footer" id="footerLogo"><img src="/images/logo.png" alt="Shubh Enterprises logo" /></div>
+            <div class="brand-text">
+              <div class="brand-name brand-name--footer" id="footerName">Shubh Enterprises</div>
+              <div class="brand-tag brand-tag--footer" id="footerTag">Wholesale Food Packaging</div>
+            </div>
+          </div>
+          <p id="footerAbout">Wholesale supplier of food packaging material for online food delivery businesses.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <a href="#products">Products</a>
+          <a href="#about">About Us</a>
+          <a href="#why">Why Choose Us</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p id="footerPhone">-</p>
+          <p id="footerEmail">-</p>
+          <p id="footerAddress">-</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> <span id="footerName2">Shubh Enterprises</span>. <span id="footerNote">Delivering Quality, Building Trust.</span></p>
+        <p style="margin-top:6px;"><a href="/admin">Admin Login</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa-float" id="waFloat" href="#" target="_blank" rel="noopener" title="Chat on WhatsApp">&#128172;</a>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

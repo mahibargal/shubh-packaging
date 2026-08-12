@@ -1,0 +1,28 @@
+{
+  "businessName": "Shubh Enterprises",
+  "tagline": "Wholesale Food Packaging Solutions",
+  "heroTitle": "Complete Packaging Material for Online Food Delivery",
+  "heroSubtitle": "Your one-stop wholesale supplier for Zomato, Swiggy & restaurant packaging. Food containers, paper boxes, carry bags, cutlery, foil and more \u2014 at the best bulk prices.",
+  "phone": "+91 79988 66998",
+  "whatsapp": "917998866998",
+  "email": "info@shubhenterprises.com",
+  "address": "Gujarat",
+  "gst": "",
+  "yearsExperience": "1",
+  "productsCount": "10",
+  "clientsCount": "5",
+  "aboutText": "Shubh Enterprises is a leading wholesale supplier of food-grade packaging materials for the online food delivery industry. We supply everything a restaurant, cloud kitchen, or delivery business needs to pack orders for Zomato, Swiggy and beyond \u2014 from leak-proof containers and meal boxes to carry bags, cutlery and foil. We focus on quality, hygiene, timely bulk delivery and the most competitive prices in the market.",
+  "primaryColor": "#0f9d58",
+  "accentColor": "#ff7043",
+  "footerNote": "Delivering Quality, Building Trust.",
+  "adminPassword": "shubh123",
+  "whyChooseUs": [
+    { "title": "Wide Range of Products", "text": "Every packaging item you need for food delivery under one roof \u2014 containers, boxes, bags, cutlery, foil and more." },
+    { "title": "Food-Grade Quality", "text": "All products are made from safe, hygienic, food-grade materials that keep food fresh and safe." },
+    { "title": "Best Wholesale Prices", "text": "Direct bulk supply means the most competitive rates for restaurants and cloud kitchens." },
+    { "title": "Fast Bulk Delivery", "text": "Reliable and timely delivery of large orders so you never run out of stock." },
+    { "title": "Eco-Friendly Options", "text": "A growing range of biodegradable and compostable packaging to help you go green." },
+    { "title": "Trusted Service", "text": "Long-term relationships built on transparency, quick communication and after-sales support." }
+  ],
+  "testimonials": []
+}

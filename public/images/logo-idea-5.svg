@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Idea 5 - Global packaging mark">
+  <defs>
+    <linearGradient id="g" x1="8" y1="8" x2="56" y2="56"><stop offset="0" stop-color="#18b574"/><stop offset="1" stop-color="#065a35"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f0d98a"/><stop offset="1" stop-color="#b8922a"/></linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#g)"/>
+  <!-- globe arc -->
+  <ellipse cx="32" cy="32" rx="22" ry="22" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.25"/>
+  <path d="M10 32 H54" stroke="#ffffff" stroke-width="1" opacity="0.2"/>
+  <path d="M32 10 C22 22 22 42 32 54 C42 42 42 22 32 10 Z" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.2"/>
+  <!-- centered package -->
+  <rect x="22" y="24" width="20" height="16" rx="3" fill="#ffffff"/>
+  <path d="M22 24 L32 17 L42 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="22" y="24" width="20" height="4" fill="url(#gold)" opacity="0.95"/>
+  <text x="32" y="36" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#0f9d58">SE</text>
+</svg>

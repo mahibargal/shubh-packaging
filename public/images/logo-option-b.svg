@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Option B - Box with S">
+  <defs>
+    <linearGradient id="bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1bc07a"/>
+      <stop offset="0.55" stop-color="#0f9d58"/>
+      <stop offset="1" stop-color="#064d2e"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f0d98a"/>
+      <stop offset="1" stop-color="#b8922a"/>
+    </linearGradient>
+    <linearGradient id="boxSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e8f5ee"/>
+    </linearGradient>
+    <linearGradient id="boxDepth" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d4ebe0"/>
+      <stop offset="1" stop-color="#b8dcc8"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="17" fill="url(#bg)"/>
+  <rect x="4" y="4" width="56" height="56" rx="15" fill="none" stroke="url(#gold)" stroke-width="1.2" opacity="0.75"/>
+  <g opacity="0.92">
+    <path d="M11 21 L30 10 L49 21 L30 32 Z" fill="#ffffff"/>
+    <path d="M30 10 L49 21 L49 27 L30 38 L30 32 Z" fill="url(#boxDepth)"/>
+    <path d="M11 21 L30 32 L30 38 L11 27 Z" fill="url(#boxSide)"/>
+    <path d="M15 36 L34 25 L53 36 L34 47 Z" fill="#ffffff"/>
+    <path d="M34 25 L53 36 L53 42 L34 53 L34 47 Z" fill="url(#boxDepth)"/>
+    <path d="M15 36 L34 47 L34 53 L15 42 Z" fill="url(#boxSide)"/>
+  </g>
+  <path d="M43 18 C50 18 51 23 46 25.5 C41 28 35 27.5 35 31 C35 34.5 40 36.5 46 35"
+        fill="none" stroke="#ffffff" stroke-width="4.8" stroke-linecap="round"/>
+  <path d="M21 46 C14 46 13 41 18 38.5 C23 36 29 36.5 29 33 C29 29.5 24 27.5 18 29"
+        fill="none" stroke="#ffffff" stroke-width="4.8" stroke-linecap="round"/>
+  <path d="M12 54 H52" stroke="url(#gold)" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

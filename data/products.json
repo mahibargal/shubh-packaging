@@ -1,0 +1,682 @@
+{
+  "categories": [
+    {
+      "id": "containers",
+      "name": "Food Containers"
+    },
+    {
+      "id": "meal-boxes",
+      "name": "Paper & Meal Boxes"
+    },
+    {
+      "id": "carry-bags",
+      "name": "Carry Bags"
+    },
+    {
+      "id": "cutlery",
+      "name": "Cutlery & Spoons"
+    },
+    {
+      "id": "foil",
+      "name": "Aluminium Foil"
+    },
+    {
+      "id": "cups",
+      "name": "Cups & Glasses"
+    },
+    {
+      "id": "biodegradable",
+      "name": "Biodegradable / Bagasse"
+    },
+    {
+      "id": "accessories",
+      "name": "Accessories"
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "Round Plastic Food Container",
+      "category": "containers",
+      "code": "RND-250B",
+      "sizes": "250ml, 500ml, 750ml, 1000ml",
+      "description": "Leak-proof, microwave-safe round containers with airtight lids. Ideal for curries, gravies and liquid items in delivery orders.",
+      "price": "From ₹1.20 / pc",
+      "image": "/images/round-container.png",
+      "featured": true,
+      "tags": [
+        "leak-proof",
+        "microwave-safe"
+      ],
+      "specs": [
+        {
+          "label": "Material",
+          "value": "Food-grade PP"
+        },
+        {
+          "label": "Container Color",
+          "value": "Black"
+        },
+        {
+          "label": "Lid Color",
+          "value": "Transparent"
+        },
+        {
+          "label": "Microwave Safe",
+          "value": "Yes"
+        },
+        {
+          "label": "Leak-Proof",
+          "value": "Yes"
+        },
+        {
+          "label": "Reusable",
+          "value": "Yes"
+        },
+        {
+          "label": "Packing",
+          "value": "500 pcs / box"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "name": "Rectangular Meal Container (3 Compartment)",
+      "category": "containers",
+      "code": "MEAL-3CP",
+      "sizes": "500ml, 750ml, 1000ml",
+      "description": "Multi-compartment plastic containers to keep rice, curry and sides separate. Perfect for full meal deliveries.",
+      "price": "From ₹2.50 / pc",
+      "image": "/images/meal-container.png",
+      "featured": true,
+      "tags": [
+        "meal",
+        "compartment"
+      ],
+      "specs": [
+        {
+          "label": "Material",
+          "value": "Food-grade PP"
+        },
+        {
+          "label": "Compartments",
+          "value": "3"
+        },
+        {
+          "label": "Container Color",
+          "value": "Black"
+        },
+        {
+          "label": "Lid Type",
+          "value": "Clear snap-on"
+        },
+        {
+          "label": "Microwave Safe",
+          "value": "Yes"
+        },
+        {
+          "label": "Leak-Proof",
+          "value": "Yes"
+        },
+        {
+          "label": "Packing",
+          "value": "300 pcs / box"
+        }
+      ]
+    },
+    {
+      "id": "p13",
+      "name": "Rectangular Meal Container (5 Compartment)",
+      "category": "containers",
+      "code": "MEAL-5CP",
+      "sizes": "1000ml, 1200ml",
+      "description": "Five-compartment plastic meal trays with airtight clear lids. Perfect for thali-style meals keeping rice, curries, sabzi and sides separate for delivery.",
+      "price": "From ₹3.50 / pc",
+      "image": "/images/meal-container-5cp.png",
+      "featured": true,
+      "tags": [
+        "meal",
+        "compartment",
+        "thali"
+      ],
+      "specs": [
+        {
+          "label": "Material",
+          "value": "Food-grade PP"
+        },
+        {
+          "label": "Compartments",
+          "value": "5"
+        },
+        {
+          "label": "Container Color",
+          "value": "Black"
+        },
+        {
+          "label": "Lid Type",
+          "value": "Clear snap-on"
+        },
+        {
+          "label": "Microwave Safe",
+          "value": "Yes"
+        },
+        {
+          "label": "Leak-Proof",
+          "value": "Yes"
+        },
+        {
+          "label": "Packing",
+          "value": "250 pcs / box"
+        }
+      ]
+    },
+    {
+      "id": "p14",
+      "name": "Rectangular Meal Container (6 Compartment)",
+      "category": "containers",
+      "code": "MEAL-6CP",
+      "sizes": "1200ml, 1500ml",
+      "description": "Six-compartment plastic meal trays with leak-resistant clear lids. Ideal for full thali platters and multi-item combo meals for online delivery.",
+      "price": "From ₹4.20 / pc",
+      "image": "/images/meal-container-6cp.png",
+      "featured": true,
+      "tags": [
+        "meal",
+        "compartment",
+        "thali"
+      ],
+      "specs": [
+        {
+          "label": "Material",
+          "value": "Food-grade PP"
+        },
+        {
+          "label": "Compartments",
+          "value": "6"
+        },
+        {
+          "label": "Container Color",
+          "value": "Black"
+        },
+        {
+          "label": "Lid Type",
+          "value": "Clear snap-on"
+        },
+        {
+          "label": "Microwave Safe",
+          "value": "Yes"
+        },
+        {
+          "label": "Leak-Proof",
+          "value": "Yes"
+        },
+        {
+          "label": "Packing",
+          "value": "200 pcs / box"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "name": "Paper Meal Box (Kraft)",
+      "category": "meal-boxes",
+      "code": "KFT-BOX",
+      "sizes": "Small, Medium, Large",
+      "description": "Sturdy kraft paper boxes for burgers, wraps, biryani and combo meals. Grease-resistant and eco-friendly.",
+      "price": "From ₹2.00 / pc",
+      "image": "/images/paper-meal-box.png",
+      "featured": true,
+      "tags": [
+        "kraft",
+        "eco-friendly"
+      ],
+      "specs": [
+        {
+          "label": "Material",
+          "value": "Kraft paper"
+        },
+        {
+          "label": "Grease Resistant",
+          "value": "Yes"
+        },
+        {
+          "label": "Eco-Friendly",
+          "value": "Yes"
+        },
+        {
+          "label": "Recyclable",
+          "value": "Yes"
+        },
+        {
+          "label": "Custom Printing",
+          "value": "Available"
+        },
+        {
+          "label": "Packing",
+          "value": "500 pcs / box"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "name": "Paper Carry Bag with Handle",
+      "category": "carry-bags",
+      "code": "PBAG-H",
+      "sizes": "Small, Medium, Large",
+      "description": "Strong kraft paper carry bags with twisted handles. Custom branding available for your restaurant.",
+      "price": "From ₹3.00 / pc",
+      "image": "/images/paper-carry-bag.png",
+      "featured": true,
+      "tags": [
+        "branding",
+        "kraft"
+      ],
+      "specs": [
+        {
+          "label": "Material",
+          "value": "Kraft paper"
+        },
+        {
+          "label": "Handle",
+          "value": "Twisted paper"
+        },
+        {
+          "label": "Custom Branding",
+          "value": "Available"
+        },
+        {
+          "label": "Eco-Friendly",
+          "value": "Yes"
+        },
+        {
+          "label": "Packing",
+          "value": "250 pcs / bundle"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "name": "Wooden Cutlery Set (Spoon/Fork/Knife)",
+      "category": "cutlery",
+      "code": "WOOD-CUT",
+      "sizes": "Individual / Combo pack",
+      "description": "Disposable wooden cutlery — 100% biodegradable and sturdy. Available wrapped or unwrapped.",
+      "price": "From ₹1.00 / set",
+      "image": "/images/wooden-cutlery.png",
+      "featured": false,
+      "tags": [
+        "wooden",
+        "biodegradable"
+      ],
+      "specs": [
+        {
+          "label": "Material",
+          "value": "Birch wood"
+        },
+        {
+          "label": "Items",
+          "value": "Spoon, Fork, Knife"
+        },
+        {
+          "label": "Biodegradable",
+          "value": "Yes"
+        },
+        {
+          "label": "Packaging Option",
+          "value": "Wrapped / Unwrapped"
+        },
+        {
+          "label": "Packing",
+          "value": "100 sets / pack"
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "name": "Aluminium Foil Container with Lid",
+      "category": "foil",
+      "code": "FOIL-CT",
+      "sizes": "250ml, 450ml, 650ml, 750ml",
+      "description": "Heavy-duty silver foil containers with paper lids. Great for hot, oily and gravy items.",
+      "price": "From ₹1.80 / pc",
+      "image": "/images/foil-container.png",
+      "featured": true,
+      "tags": [
+        "hot-food",
+        "recyclable"
+      ],
+      "specs": [
+        {
+          "label": "Material",
+          "value": "Aluminium"
+        },
+        {
+          "label": "Lid",
+          "value": "Paper board"
+        },
+        {
+          "label": "Heat Resistant",
+          "value": "Yes"
+        },
+        {
+          "label": "Recyclable",
+          "value": "Yes"
+        },
+        {
+          "label": "Packing",
+          "value": "500 pcs / box"
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "name": "Paper Cups (Hot & Cold)",
+      "category": "cups",
+      "code": "PCUP",
+      "sizes": "80ml, 150ml, 250ml, 350ml",
+      "description": "Food-grade paper cups for tea, coffee, juices and cold drinks. Double-wall option available.",
+      "price": "From ₹0.60 / pc",
+      "image": "/images/paper-cups.png",
+      "featured": false,
+      "tags": [
+        "beverage"
+      ],
+      "specs": [
+        {
+          "label": "Material",
+          "value": "Food-grade paper"
+        },
+        {
+          "label": "Use",
+          "value": "Hot & Cold drinks"
+        },
+        {
+          "label": "Wall Type",
+          "value": "Single / Double"
+        },
+        {
+          "label": "Custom Printing",
+          "value": "Available"
+        },
+        {
+          "label": "Packing",
+          "value": "1000 pcs / box"
+        }
+      ]
+    },
+    {
+      "id": "p8",
+      "name": "Bagasse Meal Tray (Compostable)",
+      "category": "biodegradable",
+      "code": "BAG-TRAY",
+      "sizes": "2CP, 3CP, 4CP, 5CP",
+      "description": "Sugarcane bagasse compartment trays — compostable, sturdy and microwave-safe. A premium eco choice.",
+      "price": "From ₹3.50 / pc",
+      "image": "/images/bagasse-tray.png",
+      "featured": true,
+      "tags": [
+        "compostable",
+        "bagasse"
+      ],
+      "specs": [
+        {
+          "label": "Material",
+          "value": "Sugarcane bagasse"
+        },
+        {
+          "label": "Compostable",
+          "value": "Yes"
+        },
+        {
+          "label": "Microwave Safe",
+          "value": "Yes"
+        },
+        {
+          "label": "Oil & Water Resistant",
+          "value": "Yes"
+        },
+        {
+          "label": "Packing",
+          "value": "500 pcs / box"
+        }
+      ]
+    },
+    {
+      "id": "p9",
+      "name": "Aluminium Foil Roll",
+      "category": "foil",
+      "code": "FOIL-RL",
+      "sizes": "9m, 18m, 72m, 1kg",
+      "description": "Food wrapping aluminium foil rolls for kitchens. Retains heat and keeps food fresh.",
+      "price": "From ₹45 / roll",
+      "image": "/images/foil-roll.png",
+      "featured": false,
+      "tags": [
+        "wrapping"
+      ],
+      "specs": [
+        {
+          "label": "Material",
+          "value": "Aluminium foil"
+        },
+        {
+          "label": "Length Options",
+          "value": "9m / 18m / 72m"
+        },
+        {
+          "label": "Food Safe",
+          "value": "Yes"
+        },
+        {
+          "label": "Use",
+          "value": "Wrapping & storage"
+        },
+        {
+          "label": "Packing",
+          "value": "As per size"
+        }
+      ]
+    },
+    {
+      "id": "p10",
+      "name": "Tamper-Proof Container",
+      "category": "containers",
+      "code": "TMP-PRF",
+      "sizes": "500ml, 750ml, 1000ml",
+      "description": "Tamper-evident containers that ensure food safety during delivery — preferred by Zomato & Swiggy partners.",
+      "price": "From ₹3.20 / pc",
+      "image": "/images/tamper-proof.png",
+      "featured": true,
+      "tags": [
+        "tamper-proof",
+        "safety"
+      ],
+      "specs": [
+        {
+          "label": "Material",
+          "value": "Food-grade PP"
+        },
+        {
+          "label": "Seal",
+          "value": "Tamper-evident"
+        },
+        {
+          "label": "Container Color",
+          "value": "White"
+        },
+        {
+          "label": "Microwave Safe",
+          "value": "Yes"
+        },
+        {
+          "label": "Leak-Proof",
+          "value": "Yes"
+        },
+        {
+          "label": "Packing",
+          "value": "300 pcs / box"
+        }
+      ]
+    },
+    {
+      "id": "p11",
+      "name": "Cloth / Non-Woven Carry Bag",
+      "category": "carry-bags",
+      "code": "NW-DCUT",
+      "sizes": "Small, Medium, Large",
+      "description": "Reusable non-woven D-cut bags. Durable, eco-friendly and ideal for heavier orders.",
+      "price": "From ₹4.50 / pc",
+      "image": "/images/cloth-bag.png",
+      "featured": false,
+      "tags": [
+        "reusable"
+      ],
+      "specs": [
+        {
+          "label": "Material",
+          "value": "Non-woven fabric"
+        },
+        {
+          "label": "Handle",
+          "value": "D-cut"
+        },
+        {
+          "label": "Reusable",
+          "value": "Yes"
+        },
+        {
+          "label": "Eco-Friendly",
+          "value": "Yes"
+        },
+        {
+          "label": "Custom Branding",
+          "value": "Available"
+        },
+        {
+          "label": "Packing",
+          "value": "100 pcs / bundle"
+        }
+      ]
+    },
+    {
+      "id": "p12",
+      "name": "Butter Paper / Food Wrapping Sheets",
+      "category": "accessories",
+      "code": "BTR-PPR",
+      "sizes": "10x10, 12x12, Rolls",
+      "description": "Grease-proof butter paper sheets for wrapping rolls, parathas, burgers and sandwiches.",
+      "price": "From ₹0.30 / sheet",
+      "image": "/images/butter-paper.png",
+      "featured": false,
+      "tags": [
+        "grease-proof"
+      ],
+      "specs": [
+        {
+          "label": "Material",
+          "value": "Greaseproof paper"
+        },
+        {
+          "label": "Food Grade",
+          "value": "Yes"
+        },
+        {
+          "label": "Non-Stick",
+          "value": "Yes"
+        },
+        {
+          "label": "Formats",
+          "value": "Sheets & Rolls"
+        },
+        {
+          "label": "Packing",
+          "value": "500 sheets / pack"
+        }
+      ]
+    },
+    {
+      "id": "p15",
+      "name": "Sandwich Packer (Wedge Pack)",
+      "category": "meal-boxes",
+      "code": "SW-WEDGE",
+      "sizes": "Single, Double",
+      "description": "Triangular kraft sandwich wedge packs with a clear front window to display the sandwich. Grease-resistant and perfect for cafes and delivery.",
+      "price": "From ₹3.50 / pc",
+      "image": "/images/sandwich-packer.png",
+      "featured": true,
+      "tags": [
+        "sandwich",
+        "kraft",
+        "window"
+      ],
+      "specs": [
+        {
+          "label": "Material",
+          "value": "Kraft paper"
+        },
+        {
+          "label": "Window",
+          "value": "Clear film"
+        },
+        {
+          "label": "Grease Resistant",
+          "value": "Yes"
+        },
+        {
+          "label": "Eco-Friendly",
+          "value": "Yes"
+        },
+        {
+          "label": "Custom Printing",
+          "value": "Available"
+        },
+        {
+          "label": "Packing",
+          "value": "500 pcs / box"
+        }
+      ]
+    },
+    {
+      "id": "p16",
+      "name": "Biryani Packer Container",
+      "category": "containers",
+      "code": "BIR-750",
+      "sizes": "650ml, 750ml, 1000ml",
+      "description": "Heavy-duty black plastic biryani containers with tight clear lids. Leak-resistant and microwave-safe — ideal for biryani, pulao and rice meals.",
+      "price": "From ₹4.00 / pc",
+      "image": "/images/biryani-packer.png",
+      "featured": true,
+      "tags": [
+        "biryani",
+        "leak-proof",
+        "microwave-safe"
+      ],
+      "specs": [
+        {
+          "label": "Material",
+          "value": "Food-grade PP"
+        },
+        {
+          "label": "Container Color",
+          "value": "Black"
+        },
+        {
+          "label": "Lid Color",
+          "value": "Transparent"
+        },
+        {
+          "label": "Microwave Safe",
+          "value": "Yes"
+        },
+        {
+          "label": "Leak-Proof",
+          "value": "Yes"
+        },
+        {
+          "label": "Packing",
+          "value": "300 pcs / box"
+        }
+      ]
+    }
+  ]
+}

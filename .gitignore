@@ -1,0 +1,20 @@
+# Dependencies (if you add npm later)
+node_modules/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Local env secrets (never commit)
+.env
+.env.local
+
+# Temp files from server writes
+data/*.tmp
+*.log
+
+# Optional: keep local test data separate
+# data/reviews.json
